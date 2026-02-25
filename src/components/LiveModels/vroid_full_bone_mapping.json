@@ -1,0 +1,102 @@
+{
+  "humanoid": {
+    "hong": "J_Bip_C_Hips",
+    "cotSong": "J_Bip_C_Spine",
+    "ngucDuoi": "J_Bip_C_Chest",
+    "ngucTren": "J_Bip_C_UpperChest",
+    "co": "J_Bip_C_Neck",
+    "dau": "J_Bip_C_Head",
+
+    "vaiTrai": "J_Bip_L_Shoulder",
+    "canhTayTrai": "J_Bip_L_UpperArm",
+    "cangTayTrai": "J_Bip_L_LowerArm",
+    "banTayTrai": "J_Bip_L_Hand",
+
+    "tayTrai_ngonCai1": "J_Bip_L_Thumb_1",
+    "tayTrai_ngonCai2": "J_Bip_L_Thumb_2",
+    "tayTrai_ngonCai3": "J_Bip_L_Thumb_3",
+    "tayTrai_ngonTro1": "J_Bip_L_Index_1",
+    "tayTrai_ngonTro2": "J_Bip_L_Index_2",
+    "tayTrai_ngonTro3": "J_Bip_L_Index_3",
+    "tayTrai_ngonGiua1": "J_Bip_L_Middle_1",
+    "tayTrai_ngonGiua2": "J_Bip_L_Middle_2",
+    "tayTrai_ngonGiua3": "J_Bip_L_Middle_3",
+    "tayTrai_ngonApUt1": "J_Bip_L_Ring_1",
+    "tayTrai_ngonApUt2": "J_Bip_L_Ring_2",
+    "tayTrai_ngonApUt3": "J_Bip_L_Ring_3",
+    "tayTrai_ngonUt1": "J_Bip_L_Little_1",
+    "tayTrai_ngonUt2": "J_Bip_L_Little_2",
+    "tayTrai_ngonUt3": "J_Bip_L_Little_3",
+
+    "vaiPhai": "J_Bip_R_Shoulder",
+    "canhTayPhai": "J_Bip_R_UpperArm",
+    "cangTayPhai": "J_Bip_R_LowerArm",
+    "banTayPhai": "J_Bip_R_Hand",
+
+    "tayPhai_ngonCai1": "J_Bip_R_Thumb_1",
+    "tayPhai_ngonCai2": "J_Bip_R_Thumb_2",
+    "tayPhai_ngonCai3": "J_Bip_R_Thumb_3",
+    "tayPhai_ngonTro1": "J_Bip_R_Index_1",
+    "tayPhai_ngonTro2": "J_Bip_R_Index_2",
+    "tayPhai_ngonTro3": "J_Bip_R_Index_3",
+    "tayPhai_ngonGiua1": "J_Bip_R_Middle_1",
+    "tayPhai_ngonGiua2": "J_Bip_R_Middle_2",
+    "tayPhai_ngonGiua3": "J_Bip_R_Middle_3",
+    "tayPhai_ngonApUt1": "J_Bip_R_Ring_1",
+    "tayPhai_ngonApUt2": "J_Bip_R_Ring_2",
+    "tayPhai_ngonApUt3": "J_Bip_R_Ring_3",
+    "tayPhai_ngonUt1": "J_Bip_R_Little_1",
+    "tayPhai_ngonUt2": "J_Bip_R_Little_2",
+    "tayPhai_ngonUt3": "J_Bip_R_Little_3",
+
+    "duiTrai": "J_Bip_L_UpperLeg",
+    "cangChanTrai": "J_Bip_L_LowerLeg",
+    "banChanTrai": "J_Bip_L_Foot",
+    "ngonChanTrai": "J_Bip_L_ToeBase",
+
+    "duiPhai": "J_Bip_R_UpperLeg",
+    "cangChanPhai": "J_Bip_R_LowerLeg",
+    "banChanPhai": "J_Bip_R_Foot",
+    "ngonChanPhai": "J_Bip_R_ToeBase"
+  },
+
+  "hair": [
+    "J_Hair_F_00","J_Hair_F_01","J_Hair_F_02","J_Hair_F_03","J_Hair_F_04","J_Hair_F_05","J_Hair_F_06","J_Hair_F_07",
+    "J_Hair_B_00","J_Hair_B_01","J_Hair_B_02","J_Hair_B_03","J_Hair_B_04","J_Hair_B_05","J_Hair_B_06","J_Hair_B_07",
+    "J_Hair_L_00","J_Hair_L_01","J_Hair_L_02","J_Hair_L_03","J_Hair_L_04","J_Hair_L_05","J_Hair_L_06","J_Hair_L_07",
+    "J_Hair_R_00","J_Hair_R_01","J_Hair_R_02","J_Hair_R_03","J_Hair_R_04","J_Hair_R_05","J_Hair_R_06","J_Hair_R_07",
+    "J_Hair_T_00","J_Hair_T_01","J_Hair_T_02","J_Hair_T_03","J_Hair_T_04","J_Hair_T_05","J_Hair_T_06","J_Hair_T_07"
+  ],
+
+  "eye": [
+    "J_Adj_L_FaceEye", "J_Adj_R_FaceEye",
+    "J_Adj_L_FaceEyeIris", "J_Adj_R_FaceEyeIris",
+    "J_Adj_L_FaceEyeHighlight", "J_Adj_R_FaceEyeHighlight"
+  ],
+
+  "accessory": [
+    "J_Acc_Hat", "J_Acc_Glasses",
+    "J_Acc_Earrings_L", "J_Acc_Earrings_R",
+    "J_Acc_Necklace", "J_Acc_Backpack",
+    "J_Acc_Belt", "J_Acc_Scarf"
+  ],
+
+  "clothes": [
+    "J_Adj_C_Sleeve_L", "J_Adj_C_Sleeve_R",
+    "J_Adj_C_Skirt_F", "J_Adj_C_Skirt_B",
+    "J_Adj_C_Skirt_L", "J_Adj_C_Skirt_R",
+    "J_Adj_C_Pants_L", "J_Adj_C_Pants_R",
+    "J_Adj_C_ShoulderPad_L", "J_Adj_C_ShoulderPad_R"
+  ],
+
+  "face": [
+    "J_Face_Nose", "J_Face_Jaw",
+    "J_Face_Cheek_L", "J_Face_Cheek_R",
+    "J_FaceBrow_L", "J_FaceBrow_R",
+    "J_FaceMouth_L", "J_FaceMouth_R",
+    "J_FaceLipUpper", "J_FaceLipLower",
+    "J_FaceTongue_00", "J_FaceTongue_01", "J_FaceTongue_02",
+    "J_FaceEyelidUpper_L", "J_FaceEyelidUpper_R",
+    "J_FaceEyelidLower_L", "J_FaceEyelidLower_R"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",                 // ✅ Cho phép JSX
+    "esModuleInterop": true,           // ✅ Để fix lỗi import từ 'react'
+    "moduleResolution": "node",        // Đảm bảo tìm được module
+    "baseUrl": ".",                    // Cần nếu dùng alias
+    "paths": {
+      "@/*": ["src/*"]                 // ✅ Nếu bạn dùng alias @
+    }
+  }
+}
